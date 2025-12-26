@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>МЕРЬКА | PROJECT ULTIMA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Orbitron:wght@400;700;900&family=Cinzel:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="canvas-container">
+        <canvas id="bg-canvas"></canvas>
+    </div>
+
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Intro: Star Warp -->
+    <section id="intro" class="section fullscreen">
+        <div class="content-center">
+            <h1 class="glitch-title" data-text="МЕРЬКА">МЕРЬКА</h1>
+            <p class="subtitle fade-in-up delay-1">ОБНАРУЖЕНА ЖИЗНЕННАЯ ФОРМА</p>
+            <div class="timeline-origin fade-in-up delay-2">
+                <span class="date">26.12.2002</span>
+                <div class="line"></div>
+                <span class="date">26.12.2025</span>
+            </div>
+            <button id="start-btn" class="magnetic-btn fade-in-up delay-3">ИНИЦИАЛИЗАЦИЯ</button>
+        </div>
+    </section>
+
+    <!-- Main Dossier Content -->
+    <main class="hidden-content" id="main-content">
+
+        <!-- Profile / Vital Stats - BENTO GRID v3 -->
+        <section class="section" id="profile">
+            <div class="container">
+                <h2 class="section-heading">ЛИЧНОЕ ДЕЛО <span class="neon-purple">NO.23</span></h2>
+                <div class="bento-grid">
+                    <!-- Avatar/Identity -->
+                    <div class="bento-item glass large-item" data-tilt>
+                        <div class="badge-top">TOP SECRET</div>
+                        <h3>ИМЯ: МЕРЬКА</h3>
+                        <p class="role">СТРАТЕГ / ТЕРАПЕВТ</p>
+                        <p class="desc">"Маленький эгоист" с душой философа. Способна найти 60 военных в интернете за
+                            один день.</p>
+                        <div class="lvl-counter">LVL 23</div>
+                    </div>
+
+                    <!-- Factory Settings -->
+                    <div class="bento-item glass medium-item" data-tilt>
+                        <h3>РЕЖИМ СНА</h3>
+                        <p class="stat-big">04:00 - 13:00</p>
+                        <p class="subtext">"Возврат к заводским настройкам"</p>
+                        <div class="sleep-bar">
+                            <div class="sleep-fill"></div>
+                        </div>
+                    </div>
+
+                    <!-- Psychology -->
+                    <div class="bento-item glass medium-item" data-tilt>
+                        <h3>МЕНТОРЫ</h3>
+                        <div class="mentors-list">
+                            <span>💉 Dr. House</span>
+                            <span>🩸 Dexter</span>
+                        </div>
+                        <p class="subtext">Патологическая честность и сарказм.</p>
+                    </div>
+
+                    <!-- Weaknesses -->
+                    <div class="bento-item glass small-item warning" data-tilt>
+                        <h3>УГРОЗА</h3>
+                        <p>КУЗНЕЧИК В КРОВАТИ</p>
+                        <span class="danger-icon">🦗</span>
+                    </div>
+
+                    <!-- Superpower -->
+                    <div class="bento-item glass small-item" data-tilt>
+                        <h3>ТОПЛИВО</h3>
+                        <p>SORRISO</p>
+                        <p class="tiny-text">Белый шоколад + Малина</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events of 2025 (Timeline) -->
+        <section class="section" id="events">
+            <div class="container">
+                <h2 class="section-heading">ХРОНИКИ ГОДА</h2>
+                <div class="timeline-vertical">
+
+                    <!-- Event 1: Temu & Bank -->
+                    <div class="timeline-card left glass" data-aos>
+                        <div class="date-badge">ФИНАНСЫ</div>
+                        <h3>ГЛИТЧ "ARARAT BANK"</h3>
+                        <p>На счету 800,000 драм... или это просто смс? </p>
+                        <p>Мастер раздачи бесплатных товаров с Temu (спасено с 2% зарядки).</p>
+                    </div>
+
+                    <!-- Event 2: The Harem -->
+                    <div class="timeline-card right glass" data-aos>
+                        <div class="date-badge">СОЦИУМ</div>
+                        <h3>УПРАВЛЯЮЩАЯ ГАРЕМОМ</h3>
+                        <p>Новые кадры: Рози, Кира.</p>
+                        <p>Статус: Шейх. Успешно управляет сложными социальными связями, не вставая с кровати.</p>
+                    </div>
+
+                    <!-- Event 3: Neko -->
+                    <div class="timeline-card left glass" data-aos>
+                        <div class="date-badge">ХОББИ</div>
+                        <h3>NEKO ATSUME</h3>
+                        <p>Забота о пиксельных котах > Забота о людях.</p>
+                        <p>Покупка лучших консервов и дизайнерской мебели для виртуальных пушистиков.</p>
+                    </div>
+
+                    <!-- Event 4: Transport -->
+                    <div class="timeline-card right glass" data-aos>
+                        <div class="date-badge">ТРАНСПОРТ</div>
+                        <h3>БИТВА С ТАКСИ</h3>
+                        <p>1200 драм утром вместо 300? БОЛЬ.</p>
+                        <p>Зато есть легендарный БЕСПЛАТНЫЙ проездной, который спасает бюджет от полного краха
+                            ("Транспортный Олигарх").</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Intellect (Books) -->
+        <section class="section" id="intellect">
+            <div class="container center-text">
+                <h2>ИНТЕЛЛЕКТУАЛЬНЫЙ БУНКЕР</h2>
+                <div class="circle-counter">
+                    <!-- FIX: Added fill="none" to prevent black blob -->
+                    <svg viewBox="0 0 100 100" class="progress-ring">
+                        <circle cx="50" cy="50" r="45" stroke="#333" stroke-width="5" fill="none"></circle>
+                        <circle cx="50" cy="50" r="45" stroke="#00f2ff" stroke-width="5" fill="none"
+                            class="progress-circle-bar"></circle>
+                    </svg>
+                    <div class="counter-text">
+                        <span id="book-count">0</span>
+                        <span class="label">КНИГ</span>
+                    </div>
+                </div>
+                <div class="books-grid">
+                    <div class="book-card approved glass">
+                        <h4>ШЕСТЕРКА ВОРОНОВ</h4>
+                        <p>ОДОБРЕНО</p>
+                    </div>
+                    <div class="book-card approved glass">
+                        <h4>НИКОГДЕ</h4>
+                        <p>ОДОБРЕНО</p>
+                    </div>
+                    <div class="book-card rejected glass">
+                        <h4>МАРТИН ИДЕН</h4>
+                        <p>УНИЧТОЖЕНО</p>
+                        <p class="reason">"Нытье и плохой финал"</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Finale Surprise -->
+        <section class="section" id="surprises">
+            <div class="container">
+                <div class="hologram-box glass">
+                    <h2>СЕКРЕТНОЕ СООБЩЕНИЕ</h2>
+                    <div class="decrypt-container">
+                        <p class="encrypted-text" id="wish-text">ENCRYPTED_MESSAGE_XZJ_882_MERYKA_BDAY_23</p>
+                    </div>
+                    <button id="decrypt-btn" class="magnetic-btn">РАСШИФРОВАТЬ ДАННЫЕ</button>
+
+                    <div class="real-wish hidden-wish">
+                        <div class="scroll-letter">
+                            <h3 class="letter-head">С Днем Рождения, Мерька.</h3>
+                            <p>Тебе сегодня 23. Это не просто число, это 23 года уникального пути.</p>
+                            <br>
+                            <p>Ты — человек, который может сочетать в себе спасателя душ в три часа ночи и "маленького
+                                эгоиста". Ты можешь быть уставшей, можешь откладывать дела, можешь ненавидеть весь мир
+                                из-за цен на такси... но именно это делает тебя тобой.</p>
+                            <br>
+                            <p>Твоя любовь к книгам — это не просто хобби, это жажда прожить тысячи жизней. И я желаю
+                                тебе, чтобы твоя собственная жизнь была интереснее любого романа Нила Геймана. Чтобы в
+                                ней было меньше "Мартина Идена" и больше магии "Никогде".</p>
+                            <br>
+                            <p>Пусть твои друзья (твой личный "гарем") всегда будут рядом, ценят тебя и поддерживают
+                                твои безумные идеи.</p>
+                            <p>Пусть в твоей морозилке всегда будет мороженое Sorriso, которое не нужно делить.</p>
+                            <p>Пусть ни один кузнечик больше не посмеет нарушить твой покой.</p>
+                            <br>
+                            <p>Ты говоришь, что ты интроверт, но твой свет пробивается даже через экраны. Ты важна. Ты
+                                нужна. Ты любима.</p>
+                            <br>
+                            <p>Сияй. Читай. Живи. И никогда не снижай планку.</p>
+                            <br>
+                            <p class="signature">— Твой личный Хранитель Истории.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
